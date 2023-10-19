@@ -1,2 +1,0 @@
-# ENGINEERING EXPLORATION
-## problem definition
