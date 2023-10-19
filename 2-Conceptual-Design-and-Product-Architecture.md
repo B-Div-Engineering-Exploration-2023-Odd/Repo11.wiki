@@ -13,3 +13,5 @@ List of all the identified functions
 |8|balancing the weight
 |9|storing data
 |10|remote controlled
+
+# FUNCTION TREE
