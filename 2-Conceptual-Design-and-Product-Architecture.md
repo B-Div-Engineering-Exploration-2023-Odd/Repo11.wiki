@@ -33,4 +33,4 @@ List of all the identified functions
 *7.solar power source
 
 # 2.5 Establishing means-morphological chart 
-[Book1.xlsx](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/files/13112873/Book1.xlsx)
+![WhatsApp Image 2023-10-24 at 19 41 53_97c1f4b9](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/27a76bf2-e9fe-47f9-82f6-c617eefefb79)
