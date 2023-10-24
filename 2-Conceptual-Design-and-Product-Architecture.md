@@ -1,4 +1,4 @@
-# ESTABLISHING FUNCTION
+#2.1 ESTABLISHING FUNCTION
 List of all the identified functions
 
 |sl.NO|FUNCTION|
@@ -14,4 +14,23 @@ List of all the identified functions
 |9|storing data
 |10|remote controlled
 
-# FUNCTION TREE
+# 2.2 FUNCTION TREE
+![1697390518656](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/4c3b35cd-eacf-4f3c-8aba-90732b61fd82)
+# 2.3 functionalclustering 
+# 2.4 Sub systems identified
+*1.Gripper
+
+*2.Data processing
+
+*3.safety 
+
+*4.sensors 
+
+*5.Energy management
+
+*6.Energy storage
+
+*7.solar power source
+
+# 2.5 Establishing means-morphological chart 
+[Book1.xlsx](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/files/13112873/Book1.xlsx)
