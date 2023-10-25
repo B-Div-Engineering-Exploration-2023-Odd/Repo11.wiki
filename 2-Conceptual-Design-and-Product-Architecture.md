@@ -1,4 +1,4 @@
-#2.1 ESTABLISHING FUNCTION
+# 2.1 ESTABLISHING FUNCTION
 List of all the identified functions
 
 |sl.NO|FUNCTION|
