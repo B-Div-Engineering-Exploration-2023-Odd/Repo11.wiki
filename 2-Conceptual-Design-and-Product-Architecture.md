@@ -17,6 +17,8 @@ List of all the identified functions
 # 2.2 FUNCTION TREE
 ![1697390518656](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/4c3b35cd-eacf-4f3c-8aba-90732b61fd82)
 # 2.3 functionalclustering 
+![WhatsApp Image 2023-10-25 at 20 53 58_6b4d8609](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/0a99074d-6191-44e0-b761-4d3e2d15b88b)
+
 # 2.4 Sub systems identified
 *1.Gripper
 
