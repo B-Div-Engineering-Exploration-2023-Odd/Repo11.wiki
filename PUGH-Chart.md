@@ -25,4 +25,9 @@ Assign weights to the objects:
 ||ease of use|9|user controlling system|
 ||use of standard parts|7|the arm of the bot should be able to carry and drop the object to its place to its users need|
 ||machine performance|8|smooth in working and lifiting the objects from the arm|
-|2.|
+|2.|safty|19|the robotic arm will gently pick and place the objects as the gripper has a camera and a sensor to keep record of the working|
+||ease of use|19|its a semi automatic|
+||use of standard parts|5|the servo and the gripper of the arm must be good|
+||cost|8|coninsisting of batteries and servo motors along with sensors|
+||machine performance|9|easy to use and smooth handling|
+|3.|safety|
