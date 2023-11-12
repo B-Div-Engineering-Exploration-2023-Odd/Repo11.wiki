@@ -34,5 +34,15 @@ Assign weights to the objects:
 |3.|safety|
 
 # SELECTED DESIGN
+![WhatsApp Image 2023-10-24 at 19 52 42_532ce24d](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/ea02ff5e-b830-4839-8402-0bd0d85e6b71)
 
+# FUNCTION CLUSTERING+
+![Screenshot 2023-11-13 000418](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/1fb18e4b-5241-4059-86d8-a9265436c3b5)
 
+# INTERACTION BETWEEN SUBSYSTEM 
+|SL.NO|SUBSYSTEM|
+|-----|---------|
+|1.|object picking unit|
+|2.|sencing unit|
+|3.|placing unit|
+|4.|indication unit|
