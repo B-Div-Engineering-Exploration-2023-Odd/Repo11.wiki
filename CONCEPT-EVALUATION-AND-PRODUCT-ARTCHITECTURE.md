@@ -1,4 +1,5 @@
-# CONCEPT EVALUATION AND PRODUCT ARCHITURE
+# PUGH CHART
+
 Assign weights to the objects:
 |OBJECTIVES|WEIGHTS|
 |----------|-------|
