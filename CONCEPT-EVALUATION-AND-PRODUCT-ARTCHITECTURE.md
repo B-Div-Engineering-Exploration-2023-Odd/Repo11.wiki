@@ -33,3 +33,6 @@ Assign weights to the objects:
 ||machine performance|9|easy to use and smooth handling|
 |3.|safety|
 
+# SELECTED DESIGN
+
+
