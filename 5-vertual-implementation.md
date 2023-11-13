@@ -15,27 +15,26 @@
 
  5.3
 
-![1699498172108](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/8b497087-43a7-4f64-ae79-24a5e64de300)
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/27be49af-24df-403e-9f78-bb24d36b9589)
 
  5.4
 
-![1699498172108](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/8b497087-43a7-4f64-ae79-24a5e64de300)
-
- 5.5
-
 ![1699498172119](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/fb45ab77-5e1e-45a4-a485-c8ffba666fcb)
 
-5.6
+5.5
 
 ![1699498172129](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/6d154bed-5b36-49a9-95ca-a300a7e02bcc)
 
-5.7
+5.6
+
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/29173b1b-57fe-494a-a357-94000996d3b5)
 
-5.8
+5.7
+
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/00145a6e-2f5e-41f5-839a-391817256150)
 
-5.9
+5.8
+
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/79f9f6c4-b57e-4c2b-8778-ab7ae4e50e71)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -72,10 +71,6 @@
 2.6
 
 ![1699498611956](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/a27b1042-a616-492c-a9a1-5c3bf9c7926f)
-
-2.7
-
-![1699498611925](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/89967e0e-e812-4086-b18b-6dcc2a6d2881)
 
 2.8
 
