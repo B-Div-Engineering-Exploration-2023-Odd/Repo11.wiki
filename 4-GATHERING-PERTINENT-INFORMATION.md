@@ -1,5 +1,5 @@
 # PICK AND PLACE BOT
-2.1 Basic project research:
+4.1 Basic project research:
 |SL.no|COMPONENTS REQUIRED|MECHANISM|
 |-----|-------------------|---------|
 |1.|Aedunio Mega|microcontroller Bord|
@@ -9,6 +9,6 @@
 |5.|wheels|movement of the bot|
 |6.|servo motor|for the rotation of the arm|
 
-2.2 project report
+# 4.2 project report
 
 A Pick and Place Bot is a robotic system designed to automate the process of picking up objects from one location and precisely placing them in another. This technology has  prominence across industries due to its ability to streamline repetitive and labor tasks, enhancing efficiency and accuracy in various applications.
