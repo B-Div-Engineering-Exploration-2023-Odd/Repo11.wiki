@@ -1,16 +1,18 @@
 # 5.1 circuit diagarm
 
-![1699498611938](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/15b482ed-b7fe-46eb-a92f-d7dacdb2e5f2)
-![169
+![Screenshot 2023-11-26 222207](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/747365e5-7c23-428f-9411-987a1d4e0991)
+
 # 2D SKETCH OF ALL PARTS  
 ### 5.1
 
+![SUPPORT](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/2d49fce2-f6a4-40ed-92b1-c65f3bcbf8bb)
 
 
 
 ### 5.2
 
 
+![WhatsApp Image 2023-11-26 at 21 25 44_1765f716](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/8fe5e3a4-583a-4eed-a963-0e8c47b6b78a)
 
 
 ###  5.3
@@ -48,6 +50,8 @@
 
 # 5.3 3D MODEL:
 ### 2.1
+![Screenshot 2023-11-22 150221](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/3ac06a51-58dc-4821-b35e-3a82276b518d)
+![Screenshot 2023-11-22 150049](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/dee9fbe8-5f66-4484-a563-ba2b93d0d329)
 
 
 ### 2.2
@@ -81,3 +85,24 @@
 # 5.4 FLOW CHART:
 
 ![WhatsApp Image 2023-11-13 at 23 52 06_e12f5294](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/388b1d5e-7399-44e4-b25b-e1d632c82ea5)
+
+# 5.5 BILL OF MATERIALS
+|SL.NO|PART NAME/DRAWINGS|NAME OF THE CONSUMABLES|SPECIFICATION|QUANTITY|FABRICATION PROCESS IF REQUIRED|
+|-----|------------------|-----------------------|-------------|--------|-------------------------------|
+|1|Aurdino mega 2560 R3|off the shelf(ots)component|11.7x6x2.5cm; 36 grams|1|-|
+|2|chasis|Acrylic sheet |25x14.5 cm;|1|yes|
+|3|base|Acrlyic sheet|10x5 cm;|1|yes|
+|4|wheels|off the shelf (OTS) component|5cm in diameter|4|-|
+|5|IR Obstacle Avoidance Sensor|off the shelf (OTS) component|-|1|-|
+|6|jumper wires|off the shelf (OTS) component|M-M|20|-|
+|7|Continous Rotation servo FS90R|off the shelf (OTS) component|22x12.1x23.4 mm|3|-|
+|8|wall adapter power supply|off the shelf (OTS) component|12VDC|1|-|
+|9|HC-05 bluetooth serial module|off the shelf (OTS) component|26.9x13x2.2 mm|1|-|
+|10|Ultrasonic Sensor-HC-SR04| off the shelf (OTS) component|2-400cm|1|-|
+|11|Voltage Regulator 5v|off the shelf (OTS) component|5V|2|-|
+|12|Bread board|off the shelf (OTS) component|6.5X4.4X0.3 inch|1|-|
+|13|Dc motor|Generic Continous Rotation|L298N|3|-|
+|14|jumper wires|off the shelf (OTS) component |M-F|20|-|
+|15|jumper wires|off the shelf (OTS) component |F-F|20|-|
+|16|Normal wires|off the shelf (OTS) component |-|20|-|
+
