@@ -39,6 +39,12 @@
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/79f9f6c4-b57e-4c2b-8778-ab7ae4e50e71)
 
+### 5.9
+
+
+![1701374801557](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/d5328a43-f0a4-4dde-967d-1b323cd2c5cc)
+
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 # 5.2 2D SKETCH OF CLAW
 ### 2.8
@@ -49,13 +55,15 @@
 
 
 # 5.3 3D MODEL:
+
 ### 2.1
+
 ![Screenshot 2023-11-22 150221](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/3ac06a51-58dc-4821-b35e-3a82276b518d)
+
+##2.2
+
+
 ![Screenshot 2023-11-22 150049](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/dee9fbe8-5f66-4484-a563-ba2b93d0d329)
-
-
-### 2.2
-
 
 
 ### 2.3
@@ -64,22 +72,30 @@
 
 ### 2.4
 
-![WhatsApp Image 2023-11-13 at 22 01 26_25fe1f85](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/31ec8a03-ac55-4a08-b66e-45de1e4f16e1)
+![IMG-20231130-WA0025](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/c5f00507-058a-4f0c-a76b-aee2a2fa2295)
+
 
 ### 2.5
 
-![WhatsApp Image 2023-11-13 at 22 01 25_9113c79d](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/6c5a1f30-1553-42f7-abd1-d2f4b344660b)
+![1701373619416](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/80108617-dc3a-4d81-874c-5ce4db7c5a38)
 
-### 2.6
+## 2.6
+
 
 ![1699498611956](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/a27b1042-a616-492c-a9a1-5c3bf9c7926f)
 
-### 2.8
+### 2.7
+
+![1701373619390](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/a62a2414-cec2-4c9a-851b-ef217232e700)
+
+## 2.8
+
+![1701374489860](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/e215c18d-be09-4884-b583-ad12d12ac3e8)
 
 
-### 2.9
+## 2.9
 
-
+![1701374489851](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/5cf6e8bc-5f75-45be-b362-5d0dd93824e2)
 
 
 # 5.4 FLOW CHART:
