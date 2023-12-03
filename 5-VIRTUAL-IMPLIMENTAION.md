@@ -58,12 +58,8 @@
 
 ### 2.1
 
-![Screenshot 2023-11-22 150221](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/3ac06a51-58dc-4821-b35e-3a82276b518d)
+![Screenshot (23)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/1a62abae-896d-4e40-a30b-2acde0017c80)
 
-##2.2
-
-
-![Screenshot 2023-11-22 150049](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/dee9fbe8-5f66-4484-a563-ba2b93d0d329)
 
 
 ### 2.3
