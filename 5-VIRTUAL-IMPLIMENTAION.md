@@ -93,6 +93,16 @@
 
 ![1701374489851](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/146319662/5cf6e8bc-5f75-45be-b362-5d0dd93824e2)
 
+##2.10
+
+![Screenshot 2023-12-04 134625](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/147025769/e58d46df-65b7-4048-b70f-58ca7ec22bd3)
+## 2.11
+
+![Screenshot (1)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/147025769/7b67737e-a654-413d-92b4-8322d2ff84dc)
+
+##2.12
+
+![Screenshot 2023-12-04 140642](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/147025769/66411b86-9e4e-4af0-a401-3ae33a676707)
 
 # 5.4 FLOW CHART:
 
