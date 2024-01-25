@@ -1,6 +1,6 @@
 # 5.1 circuit diagarm
+![Screenshot 2024-01-25 152108](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/8036241f-01e2-4527-ba39-737178d3605f)
 
-![Screenshot 2023-11-26 222207](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo11/assets/145892480/747365e5-7c23-428f-9411-987a1d4e0991)
 
 # 2D SKETCH OF ALL PARTS  
 ### 5.1
