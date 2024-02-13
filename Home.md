@@ -2,22 +2,23 @@
  
 ## TEAM INFORMATION 🥇 
 -------------------------------------------------------
-# NAME: Samuel PauL
-# ROLL NO: 235
-# DIV : 'B'
+
+1. NAME: Samuel PauL
+2. ROLL NO: 235
+3. DIV : 'B'
 ____________________________________________________________________
-# NAME: Kiran s Walikar
-# ROLL NO : 227
-# DIV : 'B'
+1. NAME: Kiran s Walikar
+2. ROLL NO : 227
+3. DIV : 'B'
 ____________________________________________________________________
-# NAME : Basavaraj s
-# ROLL NO : 248
-# DIV : 'B'
+1. NAME : Basavaraj s
+2. ROLL NO : 248
+3. DIV : 'B'
 _____________________________________________________________________
-# NAME : Suraj M Katkam
-# ROLL NO : 247
-# DIV : 'B'
+1. NAME : Suraj M Katkam
+2. ROLL NO : 247
+3. DIV : 'B'
 _____________________________________________________________________
-# NAME : Rakesh G Bellannavar
-# ROLL NO : 241
-# DIV : 'B'**# ## **
+1. NAME : Rakesh G Bellannavar
+2. ROLL NO : 241
+3. DIV : 'B'
